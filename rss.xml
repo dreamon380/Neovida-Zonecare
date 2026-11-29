@@ -7,8 +7,35 @@
     <language>ko</language>
     <copyright>Copyright 2026 Neovida. ZoneCare Service.</copyright>
     <generator>ZoneCare</generator>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.zonecare.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>새는 곳은 실외기 맨 아래 코일이었습니다 — 버스 차고지 GHP 냉매 누설, 거품으로 찾고 용접으로 막기</title>
+      <link>https://www.zonecare.co.kr/blog/ghp-refrigerant-leak-coil-brazing-bus-depot/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/ghp-refrigerant-leak-coil-brazing-bus-depot/</guid>
+      <category>에어컨</category>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
+      <description>2024년 1월 김포의 한 버스 차고지 GHP 실외기 냉매 누설 수리 기록. 질소 가압·비눗물 거품으로 열교환기 하단 코일의 새는 자리를 찾고, 철망 정리·용접·재확인·진공·냉매 충전까지 사진으로 정리했습니다.</description>
+    </item>
+
+    <item>
+      <title>진료실을 맡겼던 원장님이 이번엔 집을 맡기셨습니다 — 가정집 천장형 1Way 에어컨 4대 세척</title>
+      <link>https://www.zonecare.co.kr/blog/clinic-director-home-ceiling-1way-ac-cleaning/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/clinic-director-home-ceiling-1way-ac-cleaning/</guid>
+      <category>에어컨</category>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
+      <description>이비인후과 진료실 에어컨을 맡겼던 원장님 댁에서 2026년 3월 천장형 1Way 에어컨 4대를 분해세척한 기록. 생활 공간에서 세척 커버로 덮고, 코일은 그 자리에서·부품은 욕실에서 씻는 과정을 사진으로 정리했습니다.</description>
+    </item>
+
+    <item>
+      <title>「작동이 이상하다」는 연락을 받으면 — 아파트 세대 전열교환기 작동 점검, 무엇을 꺼내 보나</title>
+      <link>https://www.zonecare.co.kr/blog/apartment-erv-operation-check-blower-filter-element/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/apartment-erv-operation-check-blower-filter-element/</guid>
+      <category>환기시스템</category>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
+      <description>2026년 3월 서울 신길동의 한 아파트 세대에서 진행한 전열교환기 작동 점검 기록. 보양부터 송풍기·필터·전열소자 확인까지, 점검하러 가면 무엇을 어떤 순서로 열어 보고, 필터 교체와 기기 세척으로 마무리했는지 사진으로 정리했습니다.</description>
+    </item>
 
     <item>
       <title>사다리 끝까지 올라가야 닿는 에어컨 — 높은 천장 4방향·1방향, 그리고 벽걸이 2대</title>
@@ -161,33 +188,6 @@
       <category>에어컨</category>
       <pubDate>Mon, 19 Oct 2026 09:00:00 +0900</pubDate>
       <description>서울 서남부의 한 이비인후과에서 대기실·진료실 천장형 실내기와 스탠드형을 분해해 세척했습니다. 필터 너머 안쪽에 무엇이 쌓이는지, 의원 작업이 가정집과 무엇이 다른지 현장 사진으로 정리했습니다.</description>
-    </item>
-
-    <item>
-      <title>세탁기 위 천장을 열면 — 안양 아파트 전열교환기 점검과 필터·소자 교체</title>
-      <link>https://www.zonecare.co.kr/blog/anyang-apartment-erv-laundry-room-filter-element/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/anyang-apartment-erv-laundry-room-filter-element/</guid>
-      <category>환기시스템</category>
-      <pubDate>Mon, 19 Oct 2026 09:00:00 +0900</pubDate>
-      <description>안양의 한 대단지 아파트에서 이틀 동안 세대별 전열교환기를 점검했습니다. 세탁실 천장에서 꺼낸 프리필터·헤파필터·열교환 소자, 그리고 집마다 달랐던 상태를 현장 사진으로 정리했습니다.</description>
-    </item>
-
-    <item>
-      <title>문을 내고 나서야 보인 것 — 물류센터 전열교환기에서 꺼낸 소자와 필터</title>
-      <link>https://www.zonecare.co.kr/blog/logistics-center-erv-element-filter-contamination/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/logistics-center-erv-element-filter-contamination/</guid>
-      <category>환기시스템</category>
-      <pubDate>Mon, 12 Oct 2026 09:00:00 +0900</pubDate>
-      <description>김포의 한 대형 물류센터 상황실 전열교환기 두 대에서 꺼낸 열교환 소자 4개와 필터 8장. 새 부품과 나란히 놓으면 차이가 보입니다. 필터가 늦으면 소자가 대신 막히는 이유를 현장 사진으로 정리했습니다.</description>
-    </item>
-
-    <item>
-      <title>지붕 위에서 멈춘 바람 — 김포독립기념관 시스템에어컨 실외기 팬모터 교체</title>
-      <link>https://www.zonecare.co.kr/blog/gimpo-independence-hall-outdoor-unit-fan-motor/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/gimpo-independence-hall-outdoor-unit-fan-motor/</guid>
-      <category>에어컨</category>
-      <pubDate>Mon, 12 Oct 2026 09:00:00 +0900</pubDate>
-      <description>김포독립기념관 시스템에어컨 실외기의 팬모터 2개와 날개, 구동 보드를 교체한 현장 기록. 실외기 팬이 하는 일, 날개와 보드를 함께 바꾼 이유, 과업지시서부터 준공까지 공공시설 수리의 순서를 정리했습니다.</description>
     </item>
 
   </channel>
