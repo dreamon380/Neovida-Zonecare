@@ -7,8 +7,35 @@
     <language>ko</language>
     <copyright>Copyright 2026 Neovida. ZoneCare Service.</copyright>
     <generator>ZoneCare</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.zonecare.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>주차장 27곳, 냉난방기 38대, 이틀 — 김포도시관리공사 주차시설팀, 흩어진 한 대씩을 도는 세척</title>
+      <link>https://www.zonecare.co.kr/blog/gimpo-urban-management-parking-27-lots-ac-38-units-cleaning/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/gimpo-urban-management-parking-27-lots-ac-38-units-cleaning/</guid>
+      <category>에어컨</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <description>김포도시관리공사 주차시설팀의 부설·공영주차장 27곳에 흩어진 냉난방기 38대(벽걸이 28·스탠드 7·천정형 2·항온항습기 1)를 이틀 동안 세척한 기록. 설비 목록으로 동선을 짜고, 좁은 관리부스 대신 주차장 바닥에서 부품을 씻은 과정을 정리했습니다.</description>
+    </item>
+
+    <item>
+      <title>에어컨에도 엔진 정비 주기가 있습니다 — GHP 실외기, 1만 시간마다 바꾸는 소모품</title>
+      <link>https://www.zonecare.co.kr/blog/ghp-outdoor-unit-10000-hour-maintenance-parts-replacement/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/ghp-outdoor-unit-10000-hour-maintenance-parts-replacement/</guid>
+      <category>에어컨</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <description>GHP는 가스 엔진으로 돌아가는 냉난방기라 자동차처럼 엔진 소모품을 운전 시간에 맞춰 바꿉니다. 고양의 한 복합시설 GHP 실외기 세 대의 점화플러그·에어필터·오일필터·구동벨트 교체 현장을 신·구 부품 사진으로 정리했습니다.</description>
+    </item>
+
+    <item>
+      <title>같은 기종이 더는 없을 때 — 단종된 전열교환기를 다른 기종으로 바꾼 날, 덕트와 통신선</title>
+      <link>https://www.zonecare.co.kr/blog/discontinued-erv-replacement-different-model-duct-wiring/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/discontinued-erv-replacement-different-model-duct-wiring/</guid>
+      <category>환기시스템</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <description>부품도 취급 업체도 없는 단종 전열교환기는 고칠 수 없고, 같은 기종으로 바꿀 수도 없습니다. 서울의 한 주상복합 아파트 세대에서 다른 기종으로 교체하며 덕트 네 가닥과 벽 조작부 통신선을 새 장비에 맞춘 과정을 정리했습니다.</description>
+    </item>
 
     <item>
       <title>실외기는 열을 버리는 곳입니다 — 사무실 건물 실외기실, 코일 사이에 낀 먼지를 씻어 낸 날</title>
@@ -161,33 +188,6 @@
       <category>에어컨</category>
       <pubDate>Mon, 02 Nov 2026 09:00:00 +0900</pubDate>
       <description>서울 서남부의 한 이비인후과 천장형 에어컨을 2024년과 2026년에 두 번 분해세척했습니다. 2년 전 보고서에 적은 녹과 부식, 2년 동안 다시 쌓인 먼지 — 세척으로 지워지는 것과 남는 것을 같은 부품 사진으로 비교했습니다.</description>
-    </item>
-
-    <item>
-      <title>같은 단지, 다른 집 — 팬트리 천장 전열교환기, 소자 너머까지 열어 보면</title>
-      <link>https://www.zonecare.co.kr/blog/anyang-apartment-pantry-erv-inside-blower/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/anyang-apartment-pantry-erv-inside-blower/</guid>
-      <category>환기시스템</category>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0900</pubDate>
-      <description>안양의 한 대단지 아파트 팬트리 천장 전열교환기를 열었습니다. 필터, 열교환 소자, 그리고 소자를 빼낸 자리의 송풍기와 바람길까지 — 필터 교체와 분해세척이 어디까지 여느냐로 갈리는 이유를 현장 사진으로 정리했습니다.</description>
-    </item>
-
-    <item>
-      <title>수영장 건물의 에어컨은 물가가 아니라 사람 곁에 있습니다 — 김포 풍무수영장 시스템에어컨 세척</title>
-      <link>https://www.zonecare.co.kr/blog/pungmu-pool-system-ac-cleaning/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/pungmu-pool-system-ac-cleaning/</guid>
-      <category>에어컨</category>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0900</pubDate>
-      <description>김포 풍무수영장 냉난방기 세척 기록. 실내기는 물가가 아니라 사물함 앞·강습실·사무실에 있었고, 필터는 먼지로 막혀 있었습니다. 수영장·체육시설 담당자가 확인할 세 가지를 정리했습니다.</description>
-    </item>
-
-    <item>
-      <title>운동기구 위 천장을 열면 — 이문동 아파트 커뮤니티 전열교환기 필터 교체</title>
-      <link>https://www.zonecare.co.kr/blog/imun-apartment-community-erv-filter-replacement/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/imun-apartment-community-erv-filter-replacement/</guid>
-      <category>환기시스템</category>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0900</pubDate>
-      <description>서울 이문동의 한 대단지 아파트 커뮤니티에서 이틀에 걸쳐 전열교환기 필터를 교체했습니다. 피트니스·독서실 천장 속 장비, 규격이 다른 네 종류의 필터, 이용 중인 시설에서 작업하는 방법을 현장 사진으로 정리했습니다.</description>
     </item>
 
   </channel>
