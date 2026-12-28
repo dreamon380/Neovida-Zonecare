@@ -7,8 +7,26 @@
     <language>ko</language>
     <copyright>Copyright 2026 Neovida. ZoneCare Service.</copyright>
     <generator>ZoneCare</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.zonecare.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>의원 세 곳, 네 번의 작업에서 남은 것 — 에어컨 세척 견적 전에 찍어 둘 사진 다섯 장</title>
+      <link>https://www.zonecare.co.kr/blog/clinic-ac-cleaning-quote-five-photos-checklist/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/clinic-ac-cleaning-quote-five-photos-checklist/</guid>
+      <category>에어컨</category>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <description>가정의학과·이비인후과·내과, 의원 세 곳에서 네 번 에어컨을 분해세척하며 정리한 견적 전 체크리스트. 실내기 모양, 바로 아래 장비, 배수구, 실외기 자리, 라벨 — 사진 다섯 장이면 준비가 달라집니다.</description>
+    </item>
+
+    <item>
+      <title>바람은 나오는데 왜 안 시원할까 — 천장형 실내기 속 부품 네 가지</title>
+      <link>https://www.zonecare.co.kr/blog/ceiling-ac-indoor-unit-four-parts-sensor-valve-heat-exchanger-drain-pump/</link>
+      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/ceiling-ac-indoor-unit-four-parts-sensor-valve-heat-exchanger-drain-pump/</guid>
+      <category>에어컨</category>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <description>천장형 에어컨에서 바람은 나오는데 시원하지 않다면 살펴볼 부품 — 온도센서, 팽창밸브 전자변, 열교환기, 드레인펌프. 2026년 현장에서 실제로 교체한 기록과 사진으로 정리했습니다.</description>
+    </item>
 
     <item>
       <title>객실 천장마다 한 대씩, 148대를 사흘에 — 청소년 숙박동 천장형 에어컨 종합세척</title>
@@ -170,24 +188,6 @@
       <category>에어컨</category>
       <pubDate>Mon, 16 Nov 2026 09:00:00 +0900</pubDate>
       <description>김포도시관리공사 지하차도관리(운양·장기지하차도) 냉난방기를 2022·2023·2025년 세 번 세척한 기록. 2025년 보고서 「문제점」에 적힌 전열교환기 소자 노후가 한 달 뒤 교체로 이어진 과정을 정리했습니다.</description>
-    </item>
-
-    <item>
-      <title>에어컨 세척에 「드레인관 준설」이 한 줄 더 붙은 날 — 김포 걸포다목적체육관</title>
-      <link>https://www.zonecare.co.kr/blog/gimpo-geolpo-gym-ac-cleaning-drain-line/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/gimpo-geolpo-gym-ac-cleaning-drain-line/</guid>
-      <category>에어컨</category>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0900</pubDate>
-      <description>2025년 6월 김포 걸포다목적체육관 천장형 4방향 1대·1방향 5대 세척과 드레인관 준설 기록. 에어컨 안의 물길(드레인판 → 드레인관)과, 13분 사이 달라진 드레인판 사진을 정리했습니다.</description>
-    </item>
-
-    <item>
-      <title>압축기를 바꾼 뒤 사흘, 스트레이너를 또 바꾼 이유 — GHP 실외기 한 대의 열흘</title>
-      <link>https://www.zonecare.co.kr/blog/ghp-compressor-replacement-then-strainer/</link>
-      <guid isPermaLink="true">https://www.zonecare.co.kr/blog/ghp-compressor-replacement-then-strainer/</guid>
-      <category>에어컨</category>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0900</pubDate>
-      <description>16개월 만에 같은 GHP 실외기의 압축기 2개를 다시 교체하고, 사흘 뒤 스트레이너까지 바꿨습니다. 지난해 다른 실외기에서 압축기를 바꾸고도 과열이 났던 기록과, 압축기 교체 때 길(스트레이너)까지 보는 이유를 정리했습니다.</description>
     </item>
 
   </channel>
